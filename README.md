@@ -67,7 +67,7 @@
 ```
 PurchasePrediction/
 ├── data/                          # Папка для данных (не включена в репозиторий)
-├── Маркетинг.ipynb       # Основной Jupyter Notebook с кодом
+├── Study-MarketingAnalytics.ipynb # Основной Jupyter Notebook с кодом
 ├── README.md                      # Описание проекта и инструкции
 ├── requirements.txt               # Список зависимостей
 ```
